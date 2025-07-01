@@ -1,0 +1,23 @@
+spack:
+  specs:
+    - neso-rng-toolkit ^neso.adaptivecpp compilationflow=cudallvm cuda_arch=89
+    - neso ^neso.adaptivecpp compilationflow=cudallvm cuda_arch=89
+  view: true
+  concretizer:
+    unify: true
+  repos:
+    - ../../NESO-Spack
+    - $spack/var/spack/repos/builtin
+  develop:
+    neso-particles:
+      path: ../../NESO-Particles
+      spec: neso-particles@working
+    neso-rng-toolkit:
+      path: ../../NESO-RNG-Toolkit
+      spec: neso-rng-toolkit@working
+    neso:
+      path: ../../NESO
+      spec: neso@working
+    nektar:
+      path: ../../NESO/nektar
+      spec: nektar@master 
