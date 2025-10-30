@@ -4,7 +4,7 @@ spack:
     - neso-rng-toolkit ^neso.adaptivecpp compilationflow=ompaccelerated
   view: true
   concretizer:
-    unify: false
+    unify: true
   repos:
     - ../../NESO-Spack
     - $spack/var/spack/repos/builtin
